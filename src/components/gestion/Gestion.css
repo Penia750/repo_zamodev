@@ -1,0 +1,119 @@
+:root{
+    --bg: #0f1724; /* deep navy */
+    --card: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    --accent: #06b6d4; /* cyan */
+    --muted: #9aa4b2;
+    --glass: rgba(255,255,255,0.04);
+}
+
+/* Page container */
+#contenedor_Gestion{
+    min-height: 70vh;
+    padding: 3rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(1200px 600px at 10% 10%, rgba(6,182,212,0.06), transparent 10%),
+                radial-gradient(900px 400px at 90% 90%, rgba(13,148,136,0.04), transparent 10%),
+                var(--bg);
+    color: #e6eef6;
+}
+
+/* Card */
+.gestion-card{
+    width: 100%;
+    max-width: 960px;
+    background: var(--card);
+    border: 1px solid rgba(255,255,255,0.04);
+    box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.gestion-main{
+    padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+}
+
+.gestion-side{
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius: 10px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch;
+}
+
+.gestion-title{
+    font-size: 1.6rem;
+    margin: 0 0 0.5rem 0;
+    letter-spacing: -0.2px;
+}
+
+.gestion-sub{
+    color: var(--muted);
+    margin: 0 0 1rem 0;
+}
+
+.account-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: var(--glass);
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+.account-row h3{
+    margin: 0;
+    font-size: 1rem;
+}
+
+.account-row p{
+    margin: 0;
+    font-weight: 600;
+    color: #fff;
+}
+
+.balance{
+    font-size: 1.25rem;
+    color: var(--accent);
+}
+
+.muted-small{
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.cta{
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(90deg,var(--accent), #0ea5a9);
+    color: #022027;
+    font-weight: 700;
+    padding: 0.6rem 0.9rem;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(6,182,212,0.12);
+    text-align: center;
+    cursor: pointer;
+    border: none;
+}
+
+/* Responsive */
+@media (max-width: 840px){
+    .gestion-card{
+        grid-template-columns: 1fr;
+    }
+
+    .gestion-side{
+        order: 2;
+    }
+}
+
+/* small tweaks */
+h1, h2, h3 { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }

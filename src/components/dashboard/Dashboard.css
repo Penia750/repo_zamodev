@@ -1,0 +1,93 @@
+:root{
+    --bg: #0f1724; /* keep same base as gestion */
+    --card: rgba(255,255,255,0.03);
+    --accent: #06b6d4;
+    --muted: #9aa4b2;
+}
+
+#contenedor_Dashboard{
+    min-height: 70vh;
+    padding: 2.25rem 1rem;
+    background: radial-gradient(900px 400px at 15% 10%, rgba(6,182,212,0.04), transparent 10%), var(--bg);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: center;
+}
+
+#bienvenida{
+    width: 100%;
+    max-width: 1100px;
+    text-align: center; /* centered as requested */
+    margin-bottom: 0.25rem;
+    font-size: 1.4rem;
+    color: #e6eef6;
+    padding: 0.5rem 1rem;
+}
+
+.dashboard-grid{
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+
+.container_hijo{
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius: 12px;
+    padding: 1.15rem;
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.75rem;
+    box-shadow: 0 8px 24px rgba(2,6,23,0.55);
+    border: 1px solid rgba(255,255,255,0.03);
+}
+
+.container_hijo h2{
+    margin: 0;
+    color: #eaf6fb;
+    font-size: 1.05rem;
+}
+
+.container_hijo p{
+    margin: 0;
+    color: var(--muted);
+}
+
+#despedida{
+    width: 100%;
+    max-width: 1100px;
+    text-align: right;
+    margin-top: 0.5rem;
+    color: var(--muted);
+    font-style: italic;
+    padding: 0.25rem 1rem;
+}
+
+/* small responsive tweaks */
+@media (max-width: 520px){
+    #bienvenida{ font-size: 1.05rem; }
+}
+
+/* Normalize legacy button style inside the dashboard cards (override previous yellow pill) */
+.container_hijo button,
+.container_hijo input[type="button"],
+.container_hijo input[type="submit"]{
+    display: inline-block;
+    width: 100%;
+    padding: 0.45rem 0.6rem;
+    border-radius: 8px;
+    background: linear-gradient(90deg,var(--accent), #0ea5a9);
+    color: #022027;
+    font-weight: 700;
+    border: none;
+    box-shadow: 0 6px 14px rgba(6,182,212,0.09);
+    cursor: pointer;
+    text-align: center;
+}
+
+.container_hijo button:active{ transform: translateY(1px); }
